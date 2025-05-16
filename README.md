@@ -48,18 +48,20 @@ Make sure the repository folder structure is set up within the repository root b
 ## How to Use
 
 1. **Place your `.svs` file(s)** into the `SVS_Images/` folder.
-   - Only one file is processed at a time.
+   - Only one file is preprocessed and annotated at a time. After preprocessing each slide, it will be saved as a structure and all preprocessed slides will be processed subsequently. 
    - Update the filename reference in `WSI_Analysis.mlx` to match your image name.
 
 2. **Open the Live Script in MATLAB**  
    You can open the main script directly by clicking the link below (if MATLAB is installed):
 
- [![Open In MATLAB Online](https://img.shields.io/badge/Open%20in-MATLAB%20Online-orange?logo=Mathworks)](https://matlab.mathworks.com/open/github.com/bhinckley712/IHCPipeline/blob/main/WSI_Analysis.mlx)
-
+ [![Open in MATLAB Online](https://www.mathworks.com/images/responsive/global/open-in-matlab-online.svg)](https://matlab.mathworks.com/open/github/v1?repo=bhinckley712/IHCPipeline&file=WSI_Analysis.mlx)
 
 3. **Run the script** section by section  
-   - The script is organized with descriptive headings and comments.
-   - Most functions are modular and can be run independently for testing.
+   - Each section is annotated to guide you through:
+     - Preprocessing and thresholding
+     - Tissue segmentation
+     - Mask and label generation
+     - Quantification and data export
 
 4. **Check the outputs**  
    - After running, MATLAB saves all results automatically to the appropriate `Output_.../` folders:
