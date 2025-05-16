@@ -58,10 +58,8 @@ Make sure the repository folder structure is set up within the repository root b
 
 3. **Run the script** section by section  
    - Each section is annotated to guide you through:
-     - Preprocessing and thresholding
-     - Tissue segmentation
-     - Mask and label generation
-     - Quantification and data export
+     - Preprocessing: Thresholding, Annotating, and Masking
+     - Processing: Tissue segmentation, Label creation, Quantification and data export
 
 4. **Check the outputs**  
    - After running, MATLAB saves all results automatically to the appropriate `Output_.../` folders:
@@ -71,6 +69,22 @@ Make sure the repository folder structure is set up within the repository root b
 5. **Adjust parameters as needed**  
    - Thresholding values, region inclusion criteria, and analysis settings can be modified within the script and/or the function files.
 
-
-
 ## Output
+When you run the pipeline, several outputs are generated and saved automatically in their respective folders:
+
+- **Output_Structures/**  
+  Saved MATLAB `.mat` files containing structures for each slide, including masks, label maps, and metadata. These structures enable easy reloading and further analysis without reprocessing raw images.
+
+- **Output_Masks/**  
+  Individual mask files representing segmented tissue regions or markers, useful for visualization or further image processing.
+
+- **Output_Labels/**  
+  Label maps that assign region IDs and annotations within the images, aiding quantification and region-specific analysis.
+
+- **Output_Data/**  
+  Aggregated tabular data exported as `.mat` and `.xlsx` files summarizing quantified marker expression, cell counts, and region statistics. This data can be used for statistical analysis or plotting.
+
+### Notes:
+- File names correspond to the original slide names to keep outputs organized.
+- You can load `.mat` files directly in MATLAB to inspect or extend analysis.
+- For visualization, masks and labels can be imported into MATLAB's Image Viewer or other compatible software.
