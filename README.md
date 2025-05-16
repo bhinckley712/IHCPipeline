@@ -34,3 +34,11 @@ IHCPipeline/
 - `SVS_Images/` should contain the `.svs` file you want to analyze. Update the file name in the Live Script before running.
 - All outputs will be saved to the corresponding `Output_.../` folders automatically when the script is run.
 - The `Functions/` folder must be added to your MATLAB path for the analysis to work.
+
+## Requirements
+
+## How to Use
+
+## Output
+
+## Citation
