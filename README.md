@@ -54,7 +54,7 @@ Make sure the repository folder structure is set up within the repository root b
 2. **Open the Live Script in MATLAB**  
    You can open the main script directly by clicking the link below (if MATLAB is installed):
 
-   [![Open In MATLAB Online](https://img.shields.io/badge/Open%20in-MATLAB%20Online-orange?logo=Mathworks)](https://matlab.mathworks.com/open/github.com/YourUsername/YourRepoName/blob/main/WSI_Analysis.mlx)
+   [![Open In MATLAB Online](https://img.shields.io/badge/Open%20in-MATLAB%20Online-orange?logo=Mathworks)](https://matlab.mathworks.com/open/github.com/bhinckley712/IHCPipeline/blob/main/WSI_Analysis.mlx)
 
    > 💡 This uses MATLAB’s `matlab:` URI scheme to open the script from GitHub in your local MATLAB install.
 
