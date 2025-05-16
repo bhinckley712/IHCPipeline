@@ -52,7 +52,7 @@ Make sure the repository folder structure is set up within the repository root b
    - Update the filename reference in `WSI_Analysis.mlx` to match your image name.
 
 2. **Open the Live Script in MATLAB**  
-   You can open the main script directly by clicking the link below (if MATLAB is installed):
+   You can open the main script directly by clicking the link below:
 
  [![Open in MATLAB Online](https://www.mathworks.com/images/responsive/global/open-in-matlab-online.svg)](https://matlab.mathworks.com/open/github/v1?repo=bhinckley712/IHCPipeline&file=WSI_Analysis.mlx)
 
