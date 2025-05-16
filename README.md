@@ -18,17 +18,17 @@ IHCPipeline/
 
 ├── SVS_Images/           Input folder for raw .svs files
 
-├── Output_Structures/    Saves .mat structures containing masks, labels, MPP values
+├── Output_Structures/    Saves .mat structures containing masks, labels, micron-to-pixel scale values
 
 ├── Output_Data/          Folder to export pixel analysis Excel data
 
-├── functions/            Folder containing helper functions used in the Live Script
+├── functions/            Folder containing functions used in the Live Script
 
 ├── WSI_Analysis.mlx      Main MATLAB Live Script for slide processing
 
 ├── README.md             Project documentation
 
-└── LICENSE               License file (e.g., MIT)
+└── LICENSE               License file
 
 ### Notes:
 - `SVS_Images/` should contain the `.svs` file you want to analyze. Update the file name in the Live Script before running.
@@ -40,5 +40,3 @@ IHCPipeline/
 ## How to Use
 
 ## Output
-
-## Citation
