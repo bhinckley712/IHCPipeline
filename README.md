@@ -45,7 +45,6 @@ This pipeline was developed and tested using:
 Make sure the repository folder structure is set up within the repository root before running the script
 
 ## How to Use
-## How to Use
 
 1. **Place your `.svs` file(s)** into the `SVS_Images/` folder.
    - Only one file is preprocessed and annotated at a time. After preprocessing each slide, it will be saved as a structure and all preprocessed slides will be processed subsequently. 
