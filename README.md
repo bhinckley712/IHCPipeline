@@ -14,21 +14,13 @@ This project is part of a capstone for the Modern Human Anatomy program at the U
 This repository is organized to support image-based analysis of whole slide images (WSIs) using MATLAB. Below is an overview of the folder and file structure:
 
 IHCPipeline/
-
-
-├── SVS_Images/           Input folder for raw .svs files
-
-├── Output_Structures/    Saves .mat structures containing masks, labels, micron-to-pixel scale values
-
-├── Output_Data/          Folder to export pixel analysis Excel data
-
-├── functions/            Folder containing functions used in the Live Script
-
-├── WSI_Analysis.mlx      Main MATLAB Live Script for slide processing
-
-├── README.md             Project documentation
-
-└── LICENSE               License file
+- `WSI_Analysis.mlx` — Main Live Script
+- `functions/` — Custom MATLAB function files
+- `SVS_Images/` — Drop your `.svs` image files here
+- `Output_Structures/` — Saved `.mat` structures (masks, labels, metadata)
+- `Output_Data/` — Aggregated tabular results or Excel exports
+- `Output_Masks/` — Individual mask files
+- `Output_Labels/` — Individual label map files
 
 ### Notes:
 - `SVS_Images/` should contain the `.svs` file you want to analyze. Update the file name in the Live Script before running.
@@ -36,7 +28,48 @@ IHCPipeline/
 - The `Functions/` folder must be added to your MATLAB path for the analysis to work.
 
 ## Requirements
+This pipeline was developed and tested using:
+
+- **MATLAB R2024b** (MathWorks, Natick, MA)
+  - Required Toolboxes:
+    - **Image Processing Toolbox**
+    - **Parallel Computing Toolbox** (for GPU-accelerated operations)
+- **Operating System:** Windows 11 Pro (64-bit)
+- **Hardware (recommended):**
+  - Processor: Intel® Core™ i7 or equivalent
+  - Memory: 32 GB RAM or higher
+  - GPU: Dedicated GPU recommended (e.g., NVIDIA® RTX series) for efficient WSI processing
+
+> ⚠️ While the script can run on lower-spec systems, processing high-resolution SVS files is significantly faster on machines with ample RAM and dedicated GPUs.
+
+Make sure the repository folder structure is set up within the repository root before running the script
 
 ## How to Use
+## How to Use
+
+1. **Place your `.svs` file(s)** into the `SVS_Images/` folder.
+   - Only one file is processed at a time.
+   - Update the filename reference in `WSI_Analysis.mlx` to match your image name.
+
+2. **Open the Live Script in MATLAB**  
+   You can open the main script directly by clicking the link below (if MATLAB is installed):
+
+   [![Open In MATLAB Online](https://img.shields.io/badge/Open%20in-MATLAB%20Online-orange?logo=Mathworks)](https://matlab.mathworks.com/open/github.com/YourUsername/YourRepoName/blob/main/WSI_Analysis.mlx)
+
+   > 💡 This uses MATLAB’s `matlab:` URI scheme to open the script from GitHub in your local MATLAB install.
+
+3. **Run the script** section by section  
+   - The script is organized with descriptive headings and comments.
+   - Most functions are modular and can be run independently for testing.
+
+4. **Check the outputs**  
+   - After running, MATLAB saves all results automatically to the appropriate `Output_.../` folders:
+     - Masks and labels are stored as `.mat` structures
+     - Aggregated quantification data is stored in `.mat` or `.xlsx` format
+
+5. **Adjust parameters as needed**  
+   - Thresholding values, region inclusion criteria, and analysis settings can be modified within the script and/or the function files.
+
+
 
 ## Output
