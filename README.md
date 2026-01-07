@@ -14,23 +14,76 @@ This project is part of a capstone for the Modern Human Anatomy program at the U
 This repository is organized to support image-based analysis of whole slide images (WSIs) using MATLAB. Below is an overview of the folder and file structure:
 
 IHCPipeline/
-
-
-├── SVS_Images/           Input folder for raw .svs files
-
-├── Output_Structures/    Saves .mat structures containing masks, labels, MPP values
-
-├── Output_Data/          Folder to export pixel analysis Excel data
-
-├── functions/            Folder containing helper functions used in the Live Script
-
-├── WSI_Analysis.mlx      Main MATLAB Live Script for slide processing
-
-├── README.md             Project documentation
-
-└── LICENSE               License file (e.g., MIT)
+- `WSI_Analysis.mlx` — Main Live Script
+- `functions/` — Custom MATLAB function files
+- `SVS_Images/` — Drop your `.svs` image files here
+- `Output_Structures/` — Saved `.mat` structures (masks, labels, metadata)
+- `Output_Data/` — Aggregated tabular results or Excel exports
+- `Output_Masks/` — Individual mask files
+- `Output_Labels/` — Individual label map files
 
 ### Notes:
 - `SVS_Images/` should contain the `.svs` file you want to analyze. Update the file name in the Live Script before running.
 - All outputs will be saved to the corresponding `Output_.../` folders automatically when the script is run.
 - The `Functions/` folder must be added to your MATLAB path for the analysis to work.
+
+## Requirements
+This pipeline was developed and tested using:
+
+- **MATLAB R2024b** (MathWorks, Natick, MA)
+  - Required Toolboxes:
+    - **Image Processing Toolbox**
+    - **Parallel Computing Toolbox** (for GPU-accelerated operations)
+- **Operating System:** Windows 11 Pro (64-bit)
+- **Hardware (recommended):**
+  - Processor: Intel® Core™ i7 or equivalent
+  - Memory: 32 GB RAM or higher
+  - GPU: Dedicated GPU recommended (e.g., NVIDIA® RTX series) for efficient WSI processing
+
+> ⚠️ While the script can run on lower-spec systems, processing high-resolution SVS files is significantly faster on machines with ample RAM and dedicated GPUs.
+
+Make sure the repository folder structure is set up within the repository root before running the script
+
+## How to Use
+
+1. **Place your `.svs` file(s)** into the `SVS_Images/` folder.
+   - Only one file is preprocessed and annotated at a time. After preprocessing each slide, it will be saved as a structure and all preprocessed slides will be processed subsequently. 
+   - Update the filename reference in `WSI_Analysis.mlx` to match your image name.
+
+2. **Open the Live Script in MATLAB**  
+   You can open the main script directly by clicking the link below:
+
+ [![Open in MATLAB Online](https://www.mathworks.com/images/responsive/global/open-in-matlab-online.svg)](https://matlab.mathworks.com/open/github/v1?repo=bhinckley712/IHCPipeline&file=WSI_Analysis.mlx)
+
+3. **Run the script** section by section  
+   - Each section is annotated to guide you through:
+     - Preprocessing: Thresholding, Annotating, and Masking
+     - Processing: Tissue segmentation, Label creation, Quantification and data export
+
+4. **Check the outputs**  
+   - After running, MATLAB saves all results automatically to the appropriate `Output_.../` folders:
+     - Masks and labels are stored as `.mat` structures
+     - Aggregated quantification data is stored in `.mat` or `.xlsx` format
+
+5. **Adjust parameters as needed**  
+   - Thresholding values, region inclusion criteria, and analysis settings can be modified within the script and/or the function files.
+
+## Output
+When you run the pipeline, several outputs are generated and saved automatically in their respective folders:
+
+- **Output_Structures/**  
+  Saved MATLAB `.mat` files containing structures for each slide, including masks, label maps, and metadata. These structures enable easy reloading and further analysis without reprocessing raw images.
+
+- **Output_Masks/**  
+  Individual mask files representing segmented tissue regions or markers, useful for visualization or further image processing.
+
+- **Output_Labels/**  
+  Label maps that assign region IDs and annotations within the images, aiding quantification and region-specific analysis.
+
+- **Output_Data/**  
+  Aggregated tabular data exported as `.mat` and `.xlsx` files summarizing quantified marker expression, cell counts, and region statistics. This data can be used for statistical analysis or plotting.
+
+### Notes:
+- File names correspond to the original slide names to keep outputs organized.
+- You can load `.mat` files directly in MATLAB to inspect or extend analysis.
+- For visualization, masks and labels can be imported into MATLAB's Image Viewer or other compatible software.
