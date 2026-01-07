@@ -8,7 +8,8 @@ This repository contains a MATLAB-based pipeline developed to analyze breast tis
 
 Using LAB color thresholding, blocked image processing, and customized masks, the script identifies and quantifies marker expression in segmented tissue regions. The pipeline is designed to assist in understanding the tumor microenvironment in postpartum breast tissue, offering reproducible and scalable analysis for histological studies.
 
-This project is part of a capstone for the Modern Human Anatomy program at the University of Colorado, Denver, Anschutz Medical Campus.
+Although designed and tested on breast tissue, the repsitory can be used and modified for an variety of IHC studies and markers. Included is a single marker analysis and multi-marker analysis for modification. 
+
 ## Repository Structure
 
 This repository is organized to support image-based analysis of whole slide images (WSIs) using MATLAB. Below is an overview of the folder and file structure:
@@ -40,7 +41,7 @@ This pipeline was developed and tested using:
   - Memory: 32 GB RAM or higher
   - GPU: Dedicated GPU recommended (e.g., NVIDIA® RTX series) for efficient WSI processing
 
-> ⚠️ While the script can run on lower-spec systems, processing high-resolution SVS files is significantly faster on machines with ample RAM and dedicated GPUs.
+> While the script can run on lower-spec systems, processing high-resolution SVS files is significantly faster on machines with ample RAM and dedicated GPUs.
 
 Make sure the repository folder structure is set up within the repository root before running the script
 
