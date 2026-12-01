@@ -17,7 +17,7 @@ This repository is organized to support image-based analysis of whole slide imag
 IHCPipeline/
 - `WSI_Analysis.mlx` — Main Live Script
 - `functions/` — Custom MATLAB function files
-- `SVS_Images/` — Drop your `.svs` image files here
+- `SVS_Images/` — Drop your `.svs` image files here (Or save them in an accessible location/hardrive)
 - `Output_Structures/` — Saved `.mat` structures (masks, labels, metadata)
 - `Output_Data/` — Aggregated tabular results or Excel exports
 - `Output_Masks/` — Individual mask files
@@ -31,7 +31,7 @@ IHCPipeline/
 ## Requirements
 This pipeline was developed and tested using:
 
-- **MATLAB R2024b** (MathWorks, Natick, MA)
+- **MATLAB R2026b** (MathWorks, Natick, MA)
   - Required Toolboxes:
     - **Image Processing Toolbox**
     - **Parallel Computing Toolbox** (for GPU-accelerated operations)
@@ -47,7 +47,7 @@ Make sure the repository folder structure is set up within the repository root b
 
 ## How to Use
 
-1. **Place your `.svs` file(s)** into the `SVS_Images/` folder.
+1. **Place your `.svs` file(s)** into the `SVS_Images/` folder, or location of choice.
    - Only one file is preprocessed and annotated at a time. After preprocessing each slide, it will be saved as a structure and all preprocessed slides will be processed subsequently. 
    - Update the filename reference in `WSI_Analysis.mlx` to match your image name.
 
