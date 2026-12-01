@@ -2,13 +2,14 @@
 
 This repository contains a MATLAB-based pipeline developed to analyze breast tissue biopsies using color segmentation. The project automates the quantification of three immunohistochemical markers:
 
-- **SEMA7A**: Associated with tumor progression
+- **SEMA7A**: A biomarker for Postpartum breast cancer recurrence
 - **CD68**: A marker for macrophages
 - **PDPN**: Highlights lymphatic vessels
 
 Using LAB color thresholding, blocked image processing, and customized masks, the script identifies and quantifies marker expression in segmented tissue regions. The pipeline is designed to assist in understanding the tumor microenvironment in postpartum breast tissue, offering reproducible and scalable analysis for histological studies.
 
-This project is part of a capstone for the Modern Human Anatomy program at the University of Colorado, Denver, Anschutz Medical Campus.
+Although designed and tested on breast tissue, the repsitory can be used and modified for an variety of IHC studies and markers. Included is a single marker analysis and multi-marker analysis for modification. 
+
 ## Repository Structure
 
 This repository is organized to support image-based analysis of whole slide images (WSIs) using MATLAB. Below is an overview of the folder and file structure:
@@ -16,7 +17,7 @@ This repository is organized to support image-based analysis of whole slide imag
 IHCPipeline/
 - `WSI_Analysis.mlx` — Main Live Script
 - `functions/` — Custom MATLAB function files
-- `SVS_Images/` — Drop your `.svs` image files here
+- `SVS_Images/` — Drop your `.svs` image files here (Or save them in an accessible location/hardrive)
 - `Output_Structures/` — Saved `.mat` structures (masks, labels, metadata)
 - `Output_Data/` — Aggregated tabular results or Excel exports
 - `Output_Masks/` — Individual mask files
@@ -30,7 +31,7 @@ IHCPipeline/
 ## Requirements
 This pipeline was developed and tested using:
 
-- **MATLAB R2024b** (MathWorks, Natick, MA)
+- **MATLAB R2026b** (MathWorks, Natick, MA)
   - Required Toolboxes:
     - **Image Processing Toolbox**
     - **Parallel Computing Toolbox** (for GPU-accelerated operations)
@@ -40,13 +41,13 @@ This pipeline was developed and tested using:
   - Memory: 32 GB RAM or higher
   - GPU: Dedicated GPU recommended (e.g., NVIDIA® RTX series) for efficient WSI processing
 
-> ⚠️ While the script can run on lower-spec systems, processing high-resolution SVS files is significantly faster on machines with ample RAM and dedicated GPUs.
+> While the script can run on lower-spec systems, processing high-resolution SVS files is significantly faster on machines with ample RAM and dedicated GPUs.
 
 Make sure the repository folder structure is set up within the repository root before running the script
 
 ## How to Use
 
-1. **Place your `.svs` file(s)** into the `SVS_Images/` folder.
+1. **Place your `.svs` file(s)** into the `SVS_Images/` folder, or location of choice.
    - Only one file is preprocessed and annotated at a time. After preprocessing each slide, it will be saved as a structure and all preprocessed slides will be processed subsequently. 
    - Update the filename reference in `WSI_Analysis.mlx` to match your image name.
 
