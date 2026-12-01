@@ -2,7 +2,7 @@
 
 This repository contains a MATLAB-based pipeline developed to analyze breast tissue biopsies using color segmentation. The project automates the quantification of three immunohistochemical markers:
 
-- **SEMA7A**: Associated with tumor progression
+- **SEMA7A**: A biomarker for Postpartum breast cancer recurrence
 - **CD68**: A marker for macrophages
 - **PDPN**: Highlights lymphatic vessels
 
